@@ -74,3 +74,27 @@ select { width: 100%; padding: .4rem; }
 .field-figure pre { overflow-x: auto; margin: 1rem 0; padding: .7rem; background: repeating-linear-gradient(to bottom, #d9e8d6 0, #d9e8d6 31px, #c8dac5 32px); font: 600 .78rem/1.8 ui-monospace, monospace; }
 .field-figure small { line-height: 1.4; display: block; }
 .formation-pair { display: grid; grid-template-columns: 1fr; gap: .5rem; }
+/* Dark theme. Keep the field diagrams distinct from the surrounding UI. */
+:root { color-scheme: dark; color: #e4e7eb; background: #17191c; }
+a, .back { color: #8dbfff; }
+.sidebar { border-color: #454a50; }
+.page-head p, .form-note { color: #b2bac3; }
+.eyebrow, .panel-label, .question-meta, .question-hint, .quiz-top, .feedback-title, .lesson-tip b { color: #b2bac3; }
+.btn { background: #30363c; color: #f1f3f5; border-color: #68717a; }
+.btn:hover, button:hover:not(:disabled) { background: #414950; }
+.panel, .setup-aside, .guide-intro, .lesson, .result-score { border-color: #454a50; }
+.guide-intro { background: #22262a; }
+select { background: #262b30; color: #e4e7eb; border: 1px solid #68717a; }
+.progress { background: #343a40; }
+.progress span { background: #92b3d4; }
+.option { background: #23272b; color: #e4e7eb; border-color: #555e67; }
+.option.correct { background: #203b2a; border-color: #6aaf7a; }
+.option.incorrect { background: #482828; border-color: #d48888; }
+.feedback { background: #203629; border-color: #6aaf7a; }
+.feedback.miss { background: #402727; border-color: #d48888; }
+.review details { border-color: #454a50; }
+.review-icon { color: #8bd39b; }
+.review-icon.wrong { color: #f09b9b; }
+.lesson-tip { border-color: #68717a; }
+.button-diagram { background: #25362d; color: #e4ece6; border-color: #718b79; }
+.xbox { border-color: #a7b7ac; }
