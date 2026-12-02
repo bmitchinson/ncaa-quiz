@@ -106,3 +106,4 @@ select { background: #262b30; color: #e4e7eb; border: 1px solid #68717a; }
 .position-target { fill: #e4c76a; stroke: #fff2bf; stroke-width: .5; }
 .position-diagram svg text { fill: #16241b; font: bold 5px system-ui, sans-serif; }
 .position-diagram svg .position-label { fill: #bacdbb; font: 3px system-ui, sans-serif; }
+.position-diagram svg .position-symbol { fill: #d6ead6; font: bold 5px system-ui, sans-serif; }
