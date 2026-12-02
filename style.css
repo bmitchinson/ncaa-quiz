@@ -98,3 +98,11 @@ select { background: #262b30; color: #e4e7eb; border: 1px solid #68717a; }
 .lesson-tip { border-color: #68717a; }
 .button-diagram { background: #25362d; color: #e4ece6; border-color: #718b79; }
 .xbox { border-color: #a7b7ac; }
+.position-diagram { margin: 1rem 0; max-width: 500px; padding: .75rem; background: #25362d; border: 1px solid #718b79; color: #e4ece6; }
+.position-diagram figcaption, .position-diagram small { font-size: .8rem; }
+.position-diagram svg { display: block; width: 100%; max-height: 300px; margin: .5rem auto; background: #1c3024; }
+.position-line { stroke: #aac5ad; stroke-width: .5; stroke-dasharray: 2 1; }
+.position-player { fill: #b6cbb8; }
+.position-target { fill: #e4c76a; stroke: #fff2bf; stroke-width: .5; }
+.position-diagram svg text { fill: #16241b; font: bold 5px system-ui, sans-serif; }
+.position-diagram svg .position-label { fill: #bacdbb; font: 3px system-ui, sans-serif; }
